@@ -100,7 +100,7 @@ export class TurnTimePublisher {
       // 未加载的 Agent（例如子 Agent 自己的会话）读不到时间线：静默跳过，不刷日志。
       const message = error instanceof Error ? error.message : String(error);
       if (!/unknown agent|not found/i.test(message)) {
-        console.error("vivid-activity: turn time row unavailable", agentId, error);
+        console.error("vivid-activity-fork: turn time row unavailable", agentId, error);
       }
     }
   }

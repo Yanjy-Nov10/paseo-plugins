@@ -46,7 +46,7 @@ describe("fold index rows", () => {
   });
 
   it("leaves this plugin's turn-end time row out of the index, so it neither splits, joins nor times a run", () => {
-    const marker = { type: "plugin", pluginId: "vivid-activity", kind: TURN_TIME_RENDERER_KIND, version: TURN_TIME_RENDERER_VERSION, data: { at, turnId: "t1", outcome: "completed" } };
+    const marker = { type: "plugin", pluginId: "vivid-activity-fork", kind: TURN_TIME_RENDERER_KIND, version: TURN_TIME_RENDERER_VERSION, data: { at, turnId: "t1", outcome: "completed" } };
     expect(wireRowFromEntry(entry(3, marker))).toBeNull();
     // Other plugin rows stay boundaries.
     expect(wireRowFromEntry(entry(3, { ...marker, kind: "vivid-other" }))).toMatchObject({ k: "b", w: "plugin" });

@@ -217,7 +217,7 @@ function hostTimeline(markerTurn: string | undefined) {
           // The append request is on its way; the host commits it only when the test says so (`commit`).
           append: (item: Record<string, unknown>) =>
             new Promise<{ seq: number; epoch: string }>((resolve) => {
-              pending.push({ item: { ...item, pluginId: "vivid-activity" }, done: () => resolve({ seq: entries.length, epoch: "e" }) });
+              pending.push({ item: { ...item, pluginId: "vivid-activity-fork" }, done: () => resolve({ seq: entries.length, epoch: "e" }) });
             }),
         },
       }),

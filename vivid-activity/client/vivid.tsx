@@ -13,7 +13,7 @@ import { useFx, useLoader } from "./fx";
 import { typeset, useTypography } from "./typography";
 
 /**
- * 本地补丁（vivid-activity）：鲜明配色 + 状态动效。上游行布局与详情视图不动，只替换行头与调色板。
+ * 本地补丁（vivid-activity-fork）：鲜明配色 + 状态动效。上游行布局与详情视图不动，只替换行头与调色板。
  * 状态色固定：运行蓝、等你琥珀、失败红、完成绿、取消灰；工具类别色与 Agent 观测台一致（见 shared/vivid-model.ts）。
  */
 export function statusColor(theme: PluginTheme, status: RowStatus, use: "solid" | "text" | "soft" | "line" = "solid"): string {

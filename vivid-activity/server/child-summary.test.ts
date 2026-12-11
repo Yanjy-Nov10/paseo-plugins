@@ -60,7 +60,7 @@ describe("compact child summaries", () => {
 
   it("never gives one of the three places to this plugin's turn-end time row", async () => {
     const command = (n: number) => ({ seqStart: n, seqEnd: n, item: { type: "tool_call", callId: `t-${n}`, name: "Bash", status: "completed", detail: { type: "shell", command: `echo ${n}` } } });
-    const marker = { seqStart: 4, seqEnd: 4, item: { type: "plugin", pluginId: "vivid-activity", kind: "vivid-turn-time", version: 1, data: { at: 1, turnId: "t1", outcome: "completed" } } };
+    const marker = { seqStart: 4, seqEnd: 4, item: { type: "plugin", pluginId: "vivid-activity-fork", kind: "vivid-turn-time", version: 1, data: { at: 1, turnId: "t1", outcome: "completed" } } };
     const card = { seqStart: 5, seqEnd: 5, item: { ...marker.item, kind: "other-card" } };
     const context = (entries: unknown[]) => ({ paseo: { agents: { ref: () => ({
       refresh: async () => ({ agent: { status: "idle", activeTurn: null } }),

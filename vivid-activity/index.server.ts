@@ -22,7 +22,7 @@ import { activitySettings } from "./shared/settings";
 type ServerApi = Parameters<Parameters<PluginServerContext["handle"]>[1]>[1]["paseo"];
 
 export default function contribute(server: PluginServerContext) {
-  const locales = createLocaleService(server, { pluginId: "vivid-activity", builtins: BUILTIN_CATALOGS });
+  const locales = createLocaleService(server, { pluginId: "vivid-activity-fork", builtins: BUILTIN_CATALOGS });
   // 0.8.0: turn tokens (server/turn-usage.ts). The plugin server's API comes with each hook and handler call.
   let api: ServerApi | null = null;
   const see = (paseo: ServerApi | undefined) => {

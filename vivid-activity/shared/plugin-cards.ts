@@ -1,6 +1,6 @@
 /**
  * 0.5.0：其他插件在客户端换成自己卡片的工具调用。Paseo 按插件 id 字母序询问时间线转换器，Bots（paseo-bots）排在
- * vivid-activity 前面，会把下面两类调用换成卡片；本插件不接管它们（client/transform.ts），折叠索引把它们记成段的边界
+ * vivid-activity-fork 前面，会把下面两类调用换成卡片；本插件不接管它们（client/transform.ts），折叠索引把它们记成段的边界
  * （shared/fold-index.ts）。否则服务端读到的仍是普通工具调用，卡片两边的工具行会被并成一段，卡片下面的行被收进卡片上面的摘要。
  *
  * 判定照抄 Bots 0.2（github.com/oliexe/paseo-bots）：

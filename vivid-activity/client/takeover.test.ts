@@ -141,9 +141,9 @@ describe("takeover scope", () => {
 
   it("recognises settings-changed events for the display settings only", () => {
     const event = (payload: unknown) => ({ type: "status", payload });
-    expect(isSettingsChange(event({ status: "plugin_settings_changed", pluginId: "vivid-activity", settingsId: "display" }), "display")).toBe(true);
+    expect(isSettingsChange(event({ status: "plugin_settings_changed", pluginId: "vivid-activity-fork", settingsId: "display" }), "display")).toBe(true);
     expect(isSettingsChange(event({ status: "plugin_settings_changed", pluginId: "x", settingsId: "other" }), "display")).toBe(false);
-    expect(isSettingsChange(event({ status: "plugin_catalog_changed", pluginId: "vivid-activity" }), "display")).toBe(false);
+    expect(isSettingsChange(event({ status: "plugin_catalog_changed", pluginId: "vivid-activity-fork" }), "display")).toBe(false);
     expect(isSettingsChange({ type: "agent_update", payload: {} }, "display")).toBe(false);
     expect(isSettingsChange(null, "display")).toBe(false);
   });

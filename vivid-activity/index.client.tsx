@@ -84,7 +84,7 @@ function SettingsSidebarItem({ currentScreen, openScreen }: PluginSidebarItemPro
 
 export default function contribute(client: PluginClientContext) {
   const stopProviderSubagents = startProviderSubagents(client.paseo);
-  const i18n = createClientI18n(client, { pluginId: "vivid-activity", boot: { "zh-CN": { boot: bootZh }, en: { boot: bootEn } } });
+  const i18n = createClientI18n(client, { pluginId: "vivid-activity-fork", boot: { "zh-CN": { boot: bootZh }, en: { boot: bootEn } } });
   const surface = lazySurfaces(client, { rpc: getClientChunk, manifest: UI_CHUNK, label: () => t("boot.name"), text: i18n, fallback: (id, props) => id === "settings" ? <ActivityIndicator color={props.theme?.colors.foregroundMuted} /> : <PlainDetail {...props} /> });
   const details = { DetailBody: surface("detail"), ReasoningText: surface("reasoning") };
   const LazySettings = surface("settings");

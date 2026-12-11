@@ -14,7 +14,7 @@ function translatedTable<T extends string>(ids: Record<T, MessageId>): Record<T,
 }
 
 /**
- * 本地补丁（vivid-activity）的纯数据部分：类别外观、状态外观、中文标签、MCP 名称拆分、等待批准的 callId。
+ * 本地补丁（vivid-activity-fork）的纯数据部分：类别外观、状态外观、中文标签、MCP 名称拆分、等待批准的 callId。
  * 不依赖 react-native，供客户端组件和单元测试共用。色相名对应 client/kit.tsx 的 vivid palette。
  */
 export type Hue = "blue" | "sky" | "cyan" | "teal" | "green" | "lime" | "amber" | "orange" | "red" | "pink" | "fuchsia" | "violet" | "indigo" | "gray";
