@@ -10,16 +10,11 @@
     "assets/screenshot-settings-dark.png"
   ],
   "requirements": {
-    "paseo": ">=0.17.5"
+    "paseo": ">=0.20.3"
   },
   "build": [
     [
-      "npm",
-      "ci",
-      "--omit=dev",
-      "--ignore-scripts",
-      "--no-audit",
-      "--no-fund"
+      "true"
     ]
   ],
   "translations": {

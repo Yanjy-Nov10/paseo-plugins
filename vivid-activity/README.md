@@ -1,5 +1,15 @@
 # Vivid Activity
 
+> **Fork notes (Yanjy-Nov10)** — this branch tracks `mcowger/paseo-plugins` and pins the plugin SDK to
+> `@getpaseo/* 0.20.3` so it runs on Paseo 0.20.x. The `build` step in `paseo-plugin.json` is a no-op
+> (`[["true"]]`) because the target host has no npm registry access: ship `node_modules` (only
+> `@getpaseo/protocol` and `prismjs` are needed) together with the code. The client chunks in
+> `server/generated/` were rebuilt from the current sources. Do not run `paseo plugin update` on this
+> copy — it would replace these changes with the upstream build.
+>
+> Sync with upstream: `git remote add upstream https://github.com/mcowger/paseo-plugins.git` then
+> `git merge upstream/main`; re-run `npm run build:chunks` after resolving conflicts.
+
 A [Paseo](https://paseo.sh) plugin that redraws an agent's thinking and tool-call rows as compact,
 color-coded activity rows with live states, folds finished runs of steps into one summary row and shows how
 long every step took. The interface supports English, Simplified Chinese and user-defined languages.
